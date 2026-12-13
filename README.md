@@ -6,7 +6,7 @@
 
 Pasangan resmi aplikasi **BerbagiFile Android**.
 
-<a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-Linux.tar.gz">
+<a href="https://apps.loji.my.id/fileshare/s.php?c=wg4qDN">
   <img src="https://img.shields.io/badge/Download-BerbagiFile%20Linux-2ea44f?style=for-the-badge&logo=linux&logoColor=white" alt="Download BerbagiFile Linux" height="48">
 </a>
 
@@ -68,7 +68,7 @@ Pasangan resmi aplikasi **BerbagiFile Android**.
 Klik tombol di bawah untuk langsung mengunduh paket Linux (`.tar.gz`):
 
 <p align="center">
-  <a href="https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-Linux.tar.gz">
+  <a href="https://apps.loji.my.id/fileshare/s.php?c=wg4qDN">
     <img src="https://img.shields.io/badge/Download-BerbagiFile%20Linux%20(.tar.gz)-2ea44f?style=for-the-badge&logo=linux&logoColor=white" alt="Download BerbagiFile Linux" height="56">
   </a>
 </p>
@@ -82,11 +82,6 @@ Isi paket:
 | `berbagifile.png` | Ikon aplikasi (512 × 512) |
 | `README.md` | Petunjuk singkat |
 
-Atau unduh lewat terminal:
-
-```bash
-wget https://github.com/USERNAME/REPO/releases/latest/download/BerbagiFile-Linux.tar.gz
-```
 
 ---
 
